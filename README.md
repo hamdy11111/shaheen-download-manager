@@ -4,16 +4,18 @@
 
 SHAHEEN is an Arabic-first Windows download manager with English and Turkish interfaces, resumable multi-connection downloads, queues, scheduling and browser integration for supported video and audio sites.
 
-**[تحميل شاهين الكامل 3.11.0 لويندوز x64 · 1.89 GB](https://github.com/hamdy11111/shaheen-download-manager/releases/download/v3.11.0/SHAHEEN-3.11.0-Full-x64.exe)**  
-[بصمة الملف SHA-256](https://github.com/hamdy11111/shaheen-download-manager/releases/download/v3.11.0/SHAHEEN-3.11.0-Full-x64.exe.sha256) · [كل ملفات الإصدار](https://github.com/hamdy11111/shaheen-download-manager/releases/tag/v3.11.0)
+**[تحميل شاهين الكامل 3.12.0 لويندوز x64](https://github.com/hamdy11111/shaheen-download-manager/releases/download/v3.12.0/SHAHEEN-3.12.0-Full-x64.exe)**  
+[بصمة الملف SHA-256](https://github.com/hamdy11111/shaheen-download-manager/releases/download/v3.12.0/SHAHEEN-3.12.0-Full-x64.exe.sha256) · [ملفات الإصدار](https://github.com/hamdy11111/shaheen-download-manager/releases/tag/v3.12.0)
 
-### قبل التثبيت
+### التثبيت والتحديث
 
-- اختر **`SHAHEEN-3.11.0-Full-x64.exe`** للحصول على الأدوات الجديدة. أغلق شاهين أولًا. ملفات التثبيت العادية والمحمولة في الإصدار نفسه تخص النسخة السابقة.
-- يتضمن المثبّت Python وFFmpeg ومحركات معالجة الوسائط. اترك الإنترنت متصلًا لتنزيل نحو **٥٫٢ جيجابايت إضافية** لنموذجي الصوت والترجمة، وتثبيت WebView2 إذا لزم. يراجع المثبّت بصمات النموذجين.
-- ملف Full غير موقّع رقميًا، وقد يعرض Windows تحذيرًا. راجع اسم الملف وبصمته قبل التشغيل. خضع المُثبّت لمراجعة الملفات والكود فقط، ولم يُجرّب على تثبيت ويندوز نظيف.
+- **حمّل ملف EXE فقط.** المثبّت يحتاج إنترنت وينزّل تلقائيًا حزمة الأدوات (بما فيها Python وFFmpeg) ونموذجَي الصوت والترجمة. قد يصل حجم التنزيل الإضافي إلى نحو ٧٫١ جيجابايت. تُفحص بصمات الملفات قبل استخدامها.
+- **عندك شاهين العادي؟** عند تفعيل فحص التحديثات في نسخة تدعم الخدمة، يظهر إشعار داخل شاهين. اختر التثبيت، أو افتح الإعدادات ← عام ← التحقق من التحديثات.
+- **عندك Full 3.11.0؟** نزّل المثبّت يدويًا مرة واحدة. أغلق شاهين بالكامل، حتى من جوار الساعة، ثم شغّل الملف واترك مجلد التثبيت الحالي. لا تُزل النسخة القديمة. تتضمن 3.12.0 رابط فحص التحديثات القادمة.
+- **عندك النسخة المحمولة؟** استخدم [ملف ZIP المحمول](https://github.com/hamdy11111/shaheen-download-manager/releases/download/v3.12.0/SHAHEEN-3.12.0-portable-x64.zip) يدويًا. أغلق شاهين واستبدل ملفات البرنامج داخل مجلده مع الاحتفاظ بمجلدات `data` و`engines` و`webview` وملفات التحميل. ملف ZIP للبرنامج المحمول فقط. يمكن فك [حزمة الأدوات](https://github.com/hamdy11111/shaheen-download-manager/releases/download/v3.12.0/SHAHEEN-3.12.0-runtime.7z) بجوار `SHAHEEN.exe` مع الاحتفاظ بالملفات الموجودة.
+- التحديث موقّع بمفتاح شاهين. قد يظهر تنبيه من ويندوز لعدم وجود شهادة ناشر Windows. لم تُجرّب الترقية على ويندوز افتراضي.
 
-**[Download SHAHEEN Full for Windows x64](https://github.com/hamdy11111/shaheen-download-manager/releases/download/v3.11.0/SHAHEEN-3.11.0-Full-x64.exe)** · 1.89 GB. Keep the installer online for about 5.2 GB of additional speech and translation models. Python and FFmpeg are included. The Full installer is unsigned and has only undergone static review.
+**[Download SHAHEEN Full 3.12.0 for Windows x64](https://github.com/hamdy11111/shaheen-download-manager/releases/download/v3.12.0/SHAHEEN-3.12.0-Full-x64.exe)**. Keep the installer online for up to about 7.1 GB of verified tools and models. Use the existing installation folder. Full 3.11.0 needs one manual upgrade. Portable users should update with the separate ZIP and keep their data folders. The app verifies its updater signature. The installer has no Windows publisher certificate.
 
 ## ٥١ أداة جديدة في شاهين الكامل
 
@@ -122,7 +124,7 @@ The 51 additions cover Windows diagnostics and window management, screen and aud
 <summary>نطاق المراجعة · Verification</summary>
 
 **DOCUMENTED** · قائمة الأدوات مأخوذة من دليل الأدوات المدمج في شاهين.  
-**OBSERVED** · شملت اختبارات المكوّنات ٦٧ فحصًا للملفات والوسائط و٢٦ اختبارًا للأدوات المساعدة. شملت مراجعة التجميع ٢٣٬٧٤٠ ملفًا ومطابقة بصمات النماذج.  
+**OBSERVED** · شملت اختبارات المكوّنات ٦٧ فحصًا للملفات والوسائط و٢٦ اختبارًا للأدوات المساعدة. يراجع فحص التجميع ملفات البرنامج وبصمات النماذج.  
 **UNVERIFIED** · لم يُختبر تشغيل مُثبّت Full على نظام ويندوز نظيف أو البث من جهاز آيفون فعلي. اختبارات المكوّنات منفصلة عن اختبار تثبيت الحزمة.
 
 </details>
@@ -131,15 +133,9 @@ The 51 additions cover Windows diagnostics and window management, screen and aud
 
 1. افتح إعدادات شاهين وفعّل جسر المتصفح من قسم تكامل المتصفح.
 2. في Chrome أو Edge افتح `chrome://extensions` أو `edge://extensions`، وفعّل وضع المطوّر ثم اختر **Load unpacked**.
-3. اختر مجلد `browser-extension\chromium` داخل مجلد تثبيت شاهين. المسار الافتراضي للنسخة الكاملة هو `%LOCALAPPDATA%\Programs\SHAHEEN Full\browser-extension\chromium`.
+3. اختر مجلد `browser-extension\chromium` داخل مجلد تثبيت شاهين. في التثبيت الجديد، المسار الافتراضي للنسخة الكاملة هو `%LOCALAPPDATA%\Programs\SHAHEEN Full\browser-extension\chromium`.
 
 After updating SHAHEEN, reload the extension on your browser’s extensions page. Browser permissions and phone pairing require your approval.
-
-## التحديثات · Updates
-
-النسخة الكاملة لها ملف تثبيت منفصل. آلية التحديث الموقّع للإصدار العادي لم تتغيّر. للوصول إلى الأدوات الجديدة استخدم رابط Full أعلاه.
-
-The existing signed updater serves the standard release. Use the separate Full installer above for the new tools.
 
 ## الخصوصية والأمان · Privacy and security
 
