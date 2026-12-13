@@ -1,47 +1,151 @@
-# SHAHEEN Download Manager · شاهين
+# شاهين · SHAHEEN Full
 
-مدير تحميل لويندوز بواجهة عربية: تحميل متعدد الاتصالات، استئناف بعد الانقطاع، طوابير وجدولة،
-وتنزيل الفيديو والصوت من يوتيوب وتيك توك وإنستجرام وغيرها بزر فوق الفيديو مباشرة.
+مدير تحميل لويندوز بواجهة عربية، يدعم تعدد الاتصالات والاستكمال بعد انقطاع الإنترنت والجدولة وطوابير التنزيل. يضيف الإصدار الكامل ٥١ أداة للعمل على الملفات والصور والصوت والفيديو من داخل شاهين.
 
-A Windows download manager with an Arabic-first interface (English and Turkish too): multi-connection
-downloads, safe resume, queues and scheduling, and video/audio from YouTube, TikTok, Instagram and more
-through a button on the video.
+SHAHEEN is an Arabic-first Windows download manager with English and Turkish interfaces, resumable multi-connection downloads, queues, scheduling and browser integration for supported video and audio sites.
 
-## التحميل · Download
+**[تحميل شاهين الكامل 3.11.0 لويندوز x64 · 1.89 GB](https://github.com/hamdy11111/shaheen-download-manager/releases/download/v3.11.0/SHAHEEN-3.11.0-Full-x64.exe)**  
+[بصمة الملف SHA-256](https://github.com/hamdy11111/shaheen-download-manager/releases/download/v3.11.0/SHAHEEN-3.11.0-Full-x64.exe.sha256) · [كل ملفات الإصدار](https://github.com/hamdy11111/shaheen-download-manager/releases/tag/v3.11.0)
 
-**[آخر إصدار · Latest release](https://github.com/hamdy11111/shaheen-download-manager/releases/latest)**: شغّل
-`SHAHEEN-Download-Manager-x.y.z-x64-setup.exe` (لكل مستخدم، لا يحتاج صلاحيات المسؤول · per user, no admin rights).
+### قبل التثبيت
 
-- الملف غير موقّع رقميًا بعد، فقد يظهر تحذير SmartScreen: *More info* ← *Run anyway*.
-  The installer is not code-signed yet; SmartScreen may warn: *More info* → *Run anyway*.
-- تحقّق من الملف ببصمة `SHA256SUMS.txt` في صفحة الإصدار · Verify it against `SHA256SUMS.txt` on the release page.
-- يتطلب WebView2 (موجود في ويندوز 11) · Requires WebView2 (included in Windows 11).
+- اختر **`SHAHEEN-3.11.0-Full-x64.exe`** للحصول على الأدوات الجديدة. أغلق شاهين أولًا. ملفات التثبيت العادية والمحمولة في الإصدار نفسه تخص النسخة السابقة.
+- يتضمن المثبّت Python وFFmpeg ومحركات معالجة الوسائط. اترك الإنترنت متصلًا لتنزيل نحو **٥٫٢ جيجابايت إضافية** لنموذجي الصوت والترجمة، وتثبيت WebView2 إذا لزم. يراجع المثبّت بصمات النموذجين.
+- ملف Full غير موقّع رقميًا، وقد يعرض Windows تحذيرًا. راجع اسم الملف وبصمته قبل التشغيل. خضع المُثبّت لمراجعة الملفات والكود فقط، ولم يُجرّب على تثبيت ويندوز نظيف.
+
+**[Download SHAHEEN Full for Windows x64](https://github.com/hamdy11111/shaheen-download-manager/releases/download/v3.11.0/SHAHEEN-3.11.0-Full-x64.exe)** · 1.89 GB. Keep the installer online for about 5.2 GB of additional speech and translation models. Python and FFmpeg are included. The Full installer is unsigned and has only undergone static review.
+
+## ٥١ أداة جديدة في شاهين الكامل
+
+<details>
+<summary><strong>الكمبيوتر وويندوز · ١٦</strong></summary>
+
+| الأداة | ماذا تفعل؟ |
+| --- | --- |
+| حرارة الجهاز | راقب المعالج والرسوميات والمراوح حسب المستشعرات المتاحة. |
+| صحة الأقراص | حالة كل قرص وساعات التشغيل والتآكل والأخطاء المتاحة. |
+| سرعة القرص | اختبار كتابة وقراءة ملف مؤقت في مجلد تختاره. |
+| فحص الفلاشة | اكتب بيانات اختبار في المساحة الفارغة ثم تحقق من كل جزء. |
+| برامج بدء التشغيل | عطّل أو أعد تشغيل برامج حسابك عند تسجيل الدخول. |
+| إزالة البرامج وبقاياها | افتح إزالة التطبيقات في ويندوز ثم راجع المجلدات المتبقية. |
+| تنظيف الملفات المؤقتة | راجع الملفات القديمة وحدد ما تنقله لسلة المحذوفات. |
+| منع النوم | أبق الكمبيوتر مستيقظًا خلال الرندر أو النقل. |
+| تثبيت نافذة | ضع نافذة فوق الجميع أو ألغ التثبيت. |
+| تقسيم الشاشة | رتّب النوافذ في أنصاف أو مناطق بأبعاد مخصصة. |
+| مسطرة الشاشة | اسحب بين نقطتين لقياس المسافة بالبكسل. |
+| عدسة مكبرة | كبّر المنطقة حول المؤشر أثناء الشرح. |
+| صوت كل برنامج | عدّل مستوى الصوت لجلسات التشغيل النشطة. |
+| تجربة الكاميرا والميكروفون | عاين الصورة وسجل عينة قصيرة بإذنك. |
+| اختبار الشاشة | تنقّل بين ألوان كاملة لاكتشاف عيوب البكسل. |
+| اختبار الكيبورد والماوس | تابع الأزرار وتكرار الضغط داخل نافذة الاختبار فقط. |
+
+</details>
+
+<details>
+<summary><strong>الإنترنت والترجمة · ٨</strong></summary>
+
+| الأداة | ماذا تفعل؟ |
+| --- | --- |
+| ترجمة جزء من الشاشة | حدد نصًا إنجليزيًا أو تركيًا واقرأ الترجمة العربية محليًا. |
+| ترجمة صوت الكمبيوتر | ترجمة عربية عائمة للصوت الإنجليزي أو التركي بدفعات قصيرة. |
+| حفظ موقع للقراءة | احفظ صفحات عامة مسموحة في نسخة نصية مترابطة. |
+| مراقبة الأسعار | اختر عنصر السعر وتلقّ تنبيهًا عند الانخفاض أثناء فتح الأداة. |
+| مراقبة صفحة | راقب نص صفحة عامة أو جزء منها أثناء فتح الأداة. |
+| رمز شبكة Wi-Fi | أدخل بيانات الشبكة يدويًا لإنشاء رمز اتصال محلي. |
+| رابط مؤقت لملف | مشاركة مباشرة مع جهاز على شبكة Tailscale الخاصة نفسها. |
+| فتح روابط متعددة | افتح الروابط على دفعات في المتصفح الافتراضي. |
+
+</details>
+
+<details>
+<summary><strong>المستندات والصوت والصورة · ٨</strong></summary>
+
+| الأداة | ماذا تفعل؟ |
+| --- | --- |
+| تحويل Word وPDF | استخرج نص PDF إلى Word أو صدّر DOCX إلى PDF. |
+| تعبئة وتوقيع PDF | أضف كتابة وتوقيعًا مرسومًا واحفظ نسخة. |
+| فصل الكلام والموسيقى | احفظ الصوت البشري والخلفية في ملفين صوتيين. |
+| إصلاح فيديو تالف | حاول إنقاذ الأجزاء القابلة للقراءة في نسخة جديدة. |
+| جدول من صورة إلى Excel | استخرج الكلمات ورتّبها حسب مواضعها في ورقة قابلة للتعديل. |
+| إزالة عنصر من صورة | لوّن الجزء الصغير المراد ملؤه من محيطه. |
+| طمس الوجوه المتحركة | اكتشاف الوجوه الأمامية وطمسها عبر الإطارات. راجع الناتج قبل النشر. |
+| مقارنة المستندات | قارن كلمات ملفين نصيين أو PDF أو DOCX. |
+
+</details>
+
+<details>
+<summary><strong>الأدوات اليومية · ١٢</strong></summary>
+
+| الأداة | ماذا تفعل؟ |
+| --- | --- |
+| مقارنة نصين | شاهد الكلمات المحذوفة والمضافة بلونين. |
+| تنظيف النص | نظّم الفراغات واحذف التكرار والرموز غير المرغوبة. |
+| قوالب الردود | اكتب الاختصار في شاهين ثم أدرج الرد في نافذتك. |
+| الكتابة بالصوت | سجّل بالعربية وراجع الكلمات قبل إدراجها مكان المؤشر. |
+| ملاحظة عائمة | اكتب ملاحظة محفوظة محليًا فوق النوافذ. |
+| الرسم على الشاشة | ارسم أسهمًا ودوائر وخطوطًا فوق سطح المكتب. |
+| حاسبة التواريخ | احسب الفرق بين يومين أو الوقت المتبقي. |
+| النسب والخصم والضريبة | احسب الخصم ثم الضريبة على السعر الجديد. |
+| باركود المنتجات | أنشئ صورة EAN-13 مع التحقق من رقم التدقيق. |
+| الأرقام بحروف عربية | حوّل الأعداد الصحيحة إلى كلمات عربية. |
+| مؤقت ومنبه وتوقيت عالمي | تابع مدنًا مختلفة واضبط تنبيهًا. |
+| إغلاق الكمبيوتر بمؤقت | اضبط وقت الإغلاق المستقل عن التنزيلات أو ألغِه. |
+
+</details>
+
+<details>
+<summary><strong>استوديو الآيفون · ٧ أدوات تجريبية</strong></summary>
+
+| الأداة | ماذا تفعل؟ |
+| --- | --- |
+| عرض شاشة الآيفون | ابدأ بث الشاشة من تطبيق شاهين على الهاتف المقترن. |
+| تسجيل شاشة الآيفون | احفظ بث الشاشة على الكمبيوتر كفيديو بدون صوت. |
+| الآيفون كميكروفون | سجل عينة صوت على الهاتف وأرسلها للكمبيوتر. |
+| لوحة المونتاج | تحكّم في Premiere المفتوح في المقدمة من الآيفون. |
+| جهاز تلقين | اعرض النص على الآيفون وتحكّم في تقدمه من هنا. |
+| ريموت PowerPoint | تنقّل بين الشرائح مع ملاحظاتك المكتوبة لكل شريحة. |
+| كاميرا مستندات | اعرض صورة حية للورقة من كاميرا الهاتف. |
+
+</details>
+
+### ملاحظات على الاستخدام
+
+- بعض القراءات تعتمد على حساسات الجهاز وتعريفاته. تحتاج الكاميرا والميكروفون إلى إذن، وتحتاج المشاركة المؤقتة إلى جهازين على شبكة Tailscale الخاصة نفسها.
+- يترجم شاهين النص والصوت من الإنجليزية والتركية إلى العربية. راجع الإملاء والترجمة وتنسيق المستند ونتيجة طمس الوجوه قبل الاعتماد عليها.
+- أدوات استوديو الآيفون تجريبية. تحتاج إلى نسخة متوافقة من تطبيق شاهين على الهاتف واقتران بالكمبيوتر. اختُبرت المحاكاة على الكمبيوتر فقط. تسجيل الشاشة هنا فيديو بلا صوت، وأداة الميكروفون ترسل عينات صوتية.
+
+### Windows Full edition
+
+The 51 additions cover Windows diagnostics and window management, screen and audio translation, offline reading and price alerts, iPhone Studio, everyday writing and calculations, PDF and Word tools, audio separation and video repair. iPhone Studio requires a compatible paired app. Phone testing used simulated devices. Screen recording is video-only.
+
+<details>
+<summary>نطاق المراجعة · Verification</summary>
+
+**DOCUMENTED** · قائمة الأدوات مأخوذة من دليل الأدوات المدمج في شاهين.  
+**OBSERVED** · شملت اختبارات المكوّنات ٦٧ فحصًا للملفات والوسائط و٢٦ اختبارًا للأدوات المساعدة. شملت مراجعة التجميع ٢٣٬٧٤٠ ملفًا ومطابقة بصمات النماذج.  
+**UNVERIFIED** · لم يُختبر تشغيل مُثبّت Full على نظام ويندوز نظيف أو البث من جهاز آيفون فعلي. اختبارات المكوّنات منفصلة عن اختبار تثبيت الحزمة.
+
+</details>
+
+## إضافة المتصفح · Browser extension
+
+1. افتح إعدادات شاهين وفعّل جسر المتصفح من قسم تكامل المتصفح.
+2. في Chrome أو Edge افتح `chrome://extensions` أو `edge://extensions`، وفعّل وضع المطوّر ثم اختر **Load unpacked**.
+3. اختر مجلد `browser-extension\chromium` داخل مجلد تثبيت شاهين. المسار الافتراضي للنسخة الكاملة هو `%LOCALAPPDATA%\Programs\SHAHEEN Full\browser-extension\chromium`.
+
+After updating SHAHEEN, reload the extension on your browser’s extensions page. Browser permissions and phone pairing require your approval.
 
 ## التحديثات · Updates
 
-من الإصدار 2.1.1 يتحقق شاهين من هذه الصفحة تلقائيًا ويعرض "تحديث متاح". لا يُثبَّت إلا مثبّت
-موقّع بمفتاح المشروع، والتوقيع مرتبط برقم الإصدار.
+النسخة الكاملة لها ملف تثبيت منفصل. آلية التحديث الموقّع للإصدار العادي لم تتغيّر. للوصول إلى الأدوات الجديدة استخدم رابط Full أعلاه.
 
-From 2.1.1 on, SHAHEEN checks this page and offers new versions. It installs only installers signed
-with the project key, and each signature is bound to its version.
+The existing signed updater serves the standard release. Use the separate Full installer above for the new tools.
 
-## إضافة المتصفح · Browser extension (Chrome / Edge)
+## الخصوصية والأمان · Privacy and security
 
-1. شاهين ← الإعدادات ← تكامل المتصفح ← **تفعيل جسر المتصفح**.
-2. `chrome://extensions` ← **Developer mode** ← **Load unpacked** ← اختر
-   `%LOCALAPPDATA%\SHAHEEN Download Manager\browser-extension\chromium`
-3. افتح أي فيديو، وسيظهر زر **تحميل بشاهين** فوقه.
+- لا يقرأ شاهين كلمات مرور المتصفح أو ملفات تعريف الارتباط، ولا يشغّل الملفات التي تنزّلها تلقائيًا.
+- استخدم التنزيل والحفظ ومراقبة الصفحات مع المحتوى المسموح لك باستخدامه. لا يتجاوز شاهين حماية DRM.
 
-After updating SHAHEEN, press the reload button on the extension in `chrome://extensions`.
+SHAHEEN does not read browser cookies or passwords, automatically run your downloads or bypass DRM. Only download or monitor content you have permission to use.
 
-## الخصوصية والأمان · Privacy & security
-
-- لا يقرأ شاهين ملفات تعريف الارتباط (الكوكيز) أو كلمات المرور من المتصفح، ولا يشغّل أي ملف تم تنزيله.
-  SHAHEEN never reads browser cookies or passwords and never runs downloaded files.
-- محركات الوسائط (yt-dlp وFFmpeg وDeno) تُنزَّل من صفحاتها الرسمية، ويُتحقق من بصمة SHA-256 لكل ملف قبل استخدامه.
-  Media engines (yt-dlp, FFmpeg, Deno) come from their official release pages and are checked against the
-  publisher's SHA-256 before use.
-- لا يتجاوز أي حماية DRM، ولا يحمّل محتوى يتطلب تسجيل دخول.
-  No DRM circumvention; content that needs a login is not downloaded.
-
-هذا المستودع لنشر الإصدارات فقط · This repository hosts releases only.
+هذا المستودع مخصص للإصدارات فقط · This repository hosts releases only.
